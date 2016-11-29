@@ -1,0 +1,10 @@
+pour lancer le projet sur votre machine c'est simple, si vous êtes sous:
+
+Linux:
+ $ sudo apt-get install npm
+ $ sudo apt-get install node
+
+Windows:
+
+
+Mac-OS:
