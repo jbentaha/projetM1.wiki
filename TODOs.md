@@ -1,2 +1,0 @@
-    B: Bugs
-    F: Fonctionnalités
