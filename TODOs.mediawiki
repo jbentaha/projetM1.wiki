@@ -1,2 +1,12 @@
- (B): Bugs
- (F): Fonctionnalités
+ (B): Bug
+ (F): Fonctionne
+
+Fait:
+    Interface graphique (F)
+    Routage (F)
+    Login/Logout (F)
+    Items (F)
+
+Non fait:
+    Search
+    affichageItems (B)
