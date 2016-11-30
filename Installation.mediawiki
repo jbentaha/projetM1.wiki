@@ -18,4 +18,5 @@ Idem comme Windows
 
 
 une fois que tous est installés, lancer : 
+    npm install
     npm start
