@@ -2,7 +2,7 @@ le module c'est le directeur dans l'application, c'est lui qui connaît tous ceu
 
 Dans la dérictive NgModule on définit tous les composants que contient notre application, comme suit: 
 
-<code>import { HomeComponent } from './home/index'; // sans oublié d'importer chaque composant à déclarer dessous</code>
+<code>import { HomeComponent } from './home'; // sans oublié d'importer chaque composant à déclarer dessous</code>
 
 <code>@NgModule({</code>
     declarations: [
