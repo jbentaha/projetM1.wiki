@@ -1,0 +1,11 @@
+le composant AppComponent c'est la page index si on veut, si le site qu'on voit au démarrage de l'application, il est toujours présent car c'est lui le père, le AppComponent contien 3 parties, le menu à gauche, le header au top, et une partie au milieu, et qui est celle spécifie à l'affichage de tous les autres composants.
+
+<div class="content">
+
+      <alert></alert>
+
+      <router-outlet></router-outlet>
+
+</div>
+
+c'est dans le <div class="content"> que tous les composant autre que AppComponent peuvent faire leurs traitements.
