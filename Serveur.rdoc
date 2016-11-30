@@ -1,0 +1,20 @@
+pour la partie backend, on a utilisé un serveur locale dédié angular2(JWT Token).
+
+/login/login.component.ts:
+    Template: la page d'authentification
+    Traitement: le composant récupère les informations de l'utilisateur et les envoie vers authentificationService
+
+/_services/authentification.service.ts:
+    ici on récupère les coordonnées de l'utilisateur, et on les envoie en POST ver le fakeBackend 
+    "/_helpers/fake-backend"
+
+/_helpers/fake-backend.ts:
+    On récupère les données envoyés par POST par le bout de code suivant:
+    "let params = JSON.parse(connection.request.getBody());"
+
+    Après on vérifie dans notre table de users, si il existe un utilisateur correspond à celui qui vient de se login:
+    "let filteredUsers = users.filter(user => {
+      return user.username === params.username && user.password === params.password;
+    });"
+    
+    
