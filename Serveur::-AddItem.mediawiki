@@ -6,6 +6,6 @@
   la méthode create() récupère les données saisies et les envoie par Post vers le Fack-Backend.
 
 /_helpers/fake-backend.ts:
-154-  let newItem = JSON.parse(connection.request.getBody()); //récupère les données envoyés par POST
-166-  localStorage.setItem('items', JSON.stringify(items)); //on rajoute les modifs dans la table (items[] : Item)
+  154-  let newItem = JSON.parse(connection.request.getBody()); //récupère les données envoyés par POST
+  166-  localStorage.setItem('items', JSON.stringify(items)); //on ajoute les modifs dans la table (items[] : Item)
 
