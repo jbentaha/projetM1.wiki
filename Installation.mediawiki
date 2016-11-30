@@ -1,4 +1,8 @@
-pour lancer le projet sur votre machine c'est simple, si vous êtes sous:
+Télécharger le projet sur github, ou utiliser $ git clone :
+    https://github.com/jbentaha/projetM1/ 
+    $ git clone https://github.com/jbentaha/projetM1/
+
+pour lancer le projet c'est simple, si vous êtes sous:
 
 Linux:
     $ sudo apt-get install npm
