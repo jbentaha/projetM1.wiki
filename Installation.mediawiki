@@ -1,10 +1,17 @@
 pour lancer le projet sur votre machine c'est simple, si vous êtes sous:
 
 Linux:
- $ sudo apt-get install npm
- $ sudo apt-get install node
+    $ sudo apt-get install npm
+    $ sudo apt-get install node
 
 Windows:
-
+Télécharger et installer NodeJS sur le site officiel    
+    https://nodejs.org/en/download/
 
 Mac-OS:
+Idem comme Windows
+    https://nodejs.org/en/download/
+
+
+une fois que tous est installés, lancer : 
+    npm start
