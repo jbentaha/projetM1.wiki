@@ -1,0 +1,6 @@
+/add.component.ts:
+  Template: le formulaire pour insérer un nouveau item
+  Traitement: récupère les données du From et les envoie ver ItemService
+
+/_services/item.service.ts:
+  la méthode create() récupère les données saisies et les envoie par Post vers le Fack-Backend.
