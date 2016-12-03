@@ -1,4 +1,4 @@
-pour la partie backend, on a utilisé un serveur locale dédié angular2(JWT Token).
+pour la partie backend, on a utilisé un serveur dédié angular2(JWT Token).
 
 /login/login.component.ts:
     Template: la page d'authentification
