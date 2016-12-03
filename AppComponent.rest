@@ -1,4 +1,4 @@
-le composant AppComponent c'est la page index si on veut, si le site qu'on voit au démarrage de l'application, il est toujours présent car c'est lui le père, le AppComponent contien 3 parties, le menu à gauche, le header au top, et une partie au milieu, et qui est celle spécifie à l'affichage de tous les autres composants.
+le composant AppComponent c'est la page index si on veut, c'est le site qu'on voit au démarrage de l'application, il est toujours présent car c'est lui le père, le AppComponent contient 3 parties, le menu à gauche, le header au top, et une partie au milieu, qui est celle spécifie à l'affichage de tous les autres composants.
 
 <div class="content">
 
@@ -8,9 +8,9 @@ le composant AppComponent c'est la page index si on veut, si le site qu'on voit 
 
 </div>
 
-c'est dans le <div class="content"> que tous les composant autre que AppComponent peuvent faire leurs traitements.
+c'est dans le <div class="content"> que tous les composant autres que AppComponent peuvent faire leurs traitements.
 
-<router-outlet>, une balise spécial angular, qui dit ici je vais afficher le résultat du lien pointé par "routerLink" quelque part dans le code, dans notre cas c'est tous les items de menu.
+<router-outlet>, une balise spéciale angular, qui dit ici je vais afficher le résultat du lien pointé par "routerLink" quelque part dans le code, dans notre cas c'est tous les items de menu.
 exemple du menu:
 
 <a routerLink="/login" routerLinkActive="active" (click)="changeHeader('Login', false, false, false, false);"> Home</a>
