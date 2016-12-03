@@ -1,4 +1,4 @@
-Télécharger le projet sur github, ou utiliser $ git clone :
+Télécharger le projet sur github, ou utiliser $ git clone : 
     https://github.com/jbentaha/projetM1/ 
     $ git clone https://github.com/jbentaha/projetM1/
 
