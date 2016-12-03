@@ -4,3 +4,5 @@
     /app/app.routing : le routage de l'application
     /app/main : l'entrée de l'application
     /app/xxx : les composants de l'application
+# Vue Globale
+
