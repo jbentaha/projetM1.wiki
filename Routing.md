@@ -1,5 +1,5 @@
-Une propriété indispensable dans n'importe quelle application, angular2 la gère très bien avec des fonctionnalité pretes à manger, tout le routage de la page se gère dans app.routing.ts, exemple pour la route vers la page "Search":
-avant tous un import indispensable de la biibliothèque angular2 de routage: 
+Une propriété indispensable dans n'importe quelle application, angular2 la gère très bien avec des fonctionnalité prêtes à manger, tout le routage de la page se gère dans app.routing.ts, exemple pour la route vers la page "Search":
+avant tout, un import indispensable de la bibliothèque angular2 de routage: 
 
 ﻿<code>import { Routes, RouterModule } from '@angular/router';</code>
 
