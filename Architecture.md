@@ -5,4 +5,4 @@
     /app/main : l'entrée de l'application
     /app/xxx : les composants de l'application
 # Vue Globale
-
+![Vue Globale](https://github.com/jbentaha/projetM1/blob/master/architecture-angularSXP.png)
